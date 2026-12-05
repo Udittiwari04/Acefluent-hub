@@ -18,7 +18,7 @@ All links are in `js/links.js`, grouped by section. Each link has `id`, `name`, 
 
 ## Calculator link
 
-The calculator links point to `../acefluent-calculator/index.html`. This works when both folders sit side by side (as in `D:\Development`). When the calculator is hosted, replace those two URLs in `links.js` with its hosted address.
+The calculator links point to the deployed calculator: https://acefluentcalculator1.onrender.com/ (team view) and `#college` (college view). If it moves, update both URLs in `links.js`.
 
 ## Files
 

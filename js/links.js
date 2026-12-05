@@ -8,14 +8,14 @@ window.HUB = {
       links: [
         { id: "app", name: "AceFluent app", desc: "The live platform students and colleges use", url: "https://app.acefluentai.com" },
         { id: "site", name: "AceFluent website", desc: "Public website", url: "https://acefluentai.com" },
-        { id: "calc", name: "Cost and pricing calculator", desc: "Our cost per student, break-even, college prices", url: "../acefluent-calculator/index.html" },
-        { id: "calcCollege", name: "College price view", desc: "Calculator view to show colleges (no internal costs on screen)", url: "../acefluent-calculator/index.html#college" }
+        { id: "calc", name: "Cost and pricing calculator", desc: "Our cost per student, break-even, college prices", url: "https://acefluentcalculator1.onrender.com/" },
+        { id: "calcCollege", name: "College price view", desc: "Calculator view to show colleges (no internal costs on screen)", url: "https://acefluentcalculator1.onrender.com/#college" }
       ]
     },
     {
       id: "sales", title: "Sales and marketing",
       links: [
-        { id: "cal", name: "Book a demo (Cal.com)", desc: "Booking page for college demos", url: "" },
+        { id: "cal", name: "Cal.com bookings", desc: "Upcoming college demos and meetings", url: "https://app.cal.com/bookings/upcoming" },
         { id: "leads", name: "College leads sheet", desc: "Excel or Google Sheet of colleges we are talking to", url: "" },
         { id: "deck", name: "Sales deck", desc: "Pitch deck for colleges", url: "" },
         { id: "linkedin", name: "LinkedIn page", desc: "Company page", url: "" },
@@ -25,8 +25,8 @@ window.HUB = {
     {
       id: "team", title: "Team and planning",
       links: [
-        { id: "trello", name: "Trello board", desc: "Tasks and sprint board", url: "" },
-        { id: "drive", name: "Google Drive", desc: "Shared company files", url: "https://drive.google.com" },
+        { id: "trello", name: "Trello board", desc: "AceFluent task tracker", url: "https://trello.com/b/w996e0AK/acefluent-task-tracker" },
+        { id: "drive", name: "Google Drive", desc: "Shared company folder", url: "https://drive.google.com/drive/folders/1ZaR3DYBleIfe75ie5A1K3npSBplA9vUZ?usp=sharing" },
         { id: "mail", name: "Gmail", desc: "Company email", url: "https://mail.google.com" },
         { id: "meet", name: "Google Meet", desc: "Team calls", url: "https://meet.google.com" },
         { id: "calendar", name: "Google Calendar", desc: "Team calendar", url: "https://calendar.google.com" }
