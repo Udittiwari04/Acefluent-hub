@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>AceFluent Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="bar">
+  <div class="brand">AceFluent <span>hub</span></div>
+  <nav class="jump" id="jump" aria-label="Sections"></nav>
+</header>
+
+<section class="band field">
+  <div class="wrap">
+    <h1>Every AceFluent tool in one place</h1>
+    <p class="lede">The app, the calculator, sales, planning, finance and cloud. Search, open, or copy a link.</p>
+    <div class="search">
+      <label for="q" class="lb">Find a tool</label>
+      <input id="q" type="search" placeholder="Type to search, or press /" autocomplete="off">
+    </div>
+    <p class="count" id="count"></p>
+  </div>
+</section>
+
+<main class="band">
+  <div class="wrap" id="groups"></div>
+  <p class="empty" id="empty" hidden>No tool matches that search.</p>
+</main>
+
+<footer class="band alt">
+  <div class="wrap note">
+    <p>Cards marked <b>Add link</b> are not set yet. Setting one here saves it only in your browser. To share it with the whole team, add it to <code>js/links.js</code> and push.</p>
+    <button class="reset" id="clearLocal" type="button">Clear links saved in this browser</button>
+  </div>
+</footer>
+
+<script src="js/links.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
